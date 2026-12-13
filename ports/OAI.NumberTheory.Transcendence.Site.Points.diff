@@ -1,0 +1,11 @@
+--- upstream/OAI/NumberTheory/Transcendence/Site/Points.lean
++++ port/OAI/NumberTheory/Transcendence/Site/Points.lean
+@@ -41 +41 @@
+-    exact ⟨(S.fiberUp p).elementsMk W ⟨z⟩, ⟨f,ULift.ext _ _ h⟩, ⟨g,ULift.ext _ _ k⟩, trivial⟩
++    exact ⟨(S.fiberUp p).elementsMk W ⟨z⟩, ⟨f,ULift.ext h⟩, ⟨g,ULift.ext k⟩, trivial⟩
+@@ -44 +44 @@
+-    exact ⟨(S.fiberUp p).elementsMk W ⟨z⟩, ⟨i,ULift.ext _ _ h⟩, by ext; exact k⟩
++    exact ⟨(S.fiberUp p).elementsMk W ⟨z⟩, ⟨i,ULift.ext h⟩, by ext; exact k⟩
+@@ -55 +55 @@
+-    exact ⟨V,f,hf,⟨y⟩,ULift.ext _ _ e⟩
++    exact ⟨V,f,hf,⟨y⟩,ULift.ext e⟩

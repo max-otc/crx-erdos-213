@@ -1,0 +1,16 @@
+--- upstream/OAI/NumberTheory/Transcendence/MumfordTate/Refine/Sign.lean
++++ port/OAI/NumberTheory/Transcendence/MumfordTate/Refine/Sign.lean
+@@ -118 +118,9 @@
+-  congrArg op (Finset.map_erase (Function.Embedding.subtype _) _ j).symm
++  by
++    apply unop_injective
++    ext x
++    simp only [erase, lower, unop_op, Finset.mem_erase, Finset.mem_map]
++    constructor
++    · rintro ⟨hx,k,hk,rfl⟩
++      exact ⟨k,⟨fun h => hx (congrArg Subtype.val h),hk⟩,rfl⟩
++    · rintro ⟨k,⟨hne,hk⟩,rfl⟩
++      exact ⟨fun h => hne (Subtype.ext h),k,hk,rfl⟩
+@@ -160,0 +169,2 @@
++  funext j
++  by_cases h : erase a j = b <;> simp [h]

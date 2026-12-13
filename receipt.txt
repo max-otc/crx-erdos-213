@@ -1,0 +1,61 @@
+Erdos213For body matches
+NonTrilinear body matches
+Triplewise body matches
+Negated target matches. KK08 covers size seven.
+Lean (version 4.35.0-rc2, arm64-apple-darwin24.6.0, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+Erdos213
+'Erdos213.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Normalize
+'Erdos213.normalize_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.normalize_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.normalize_ratNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.one_sub_normalize_ratNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Orders
+'Erdos213.Orders.no_single' depends on axioms: [propext, Quot.sound]
+'Erdos213.Orders.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Normals
+'Erdos213.six_normals' depends on axioms: [propext, Classical.choice, Quot.sound]
+Stabilizer
+'Stabilizer.constant_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stabilizer.constant_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stabilizer.single_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeakLang
+'Erdos213.weak_lang' depends on axioms: [propext, Classical.choice, Quot.sound]
+SixPoint
+'Erdos213.no_arbitrary_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedCover
+'Erdos213.invariant_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.transfer_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Assembly
+'Erdos213.from_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+OpenImage
+'Erdos213.nonzero_on_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ambient
+'Erdos213.ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.curve_step_of_plane_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thin
+'Erdos213.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frame
+'Erdos213.Frame.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.Frame.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct
+'Erdos213.no_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.from_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quadratic
+'Erdos213.common_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Samples
+'Erdos213.generic_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.Generic.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Projection
+'Erdos213.project_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified transitive hashes: 1266
+Main 487bf69e388b0ca7f438ea45191773cfa4b88587483f94070dc7b7e35c67f6cb
+Checked upstream blobs: 1266
+Instantiated
+'Erdos213.from_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.nondensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.from_finite_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.equation_of_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.from_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos213.from_chart_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
